@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Expense Tracker</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<div class="container">
+    <h1>Expense Tracker</h1>
+    <div class="income-section">
+        <input type="number" id="incomeInput" placeholder="Enter Monthly Income">
+        <div class="button-group">
+            <button onclick="setIncome()">Set</button>
+            <button class="reset-btn" onclick="resetAll()">Reset</button>
+        </div>
+    </div>
+
+    <div class="summary">
+        <div class="card">
+            <h3>Income</h3>
+            <p id="incomeDisplay">₹0</p>
+        </div>
+        <div class="card">
+            <h3>Remaining</h3>
+            <p id="remainingDisplay">₹0</p>
+        </div>
+    </div>
+
+    <div class="add-section">
+
+        <select id="category" onchange="checkOther()">
+            <option value="">Select Category</option>
+            <option value="PG">PG</option>
+            <option value="Food">Food</option>
+            <option value="Travel">Travel</option>
+            <option value="Shopping">Shopping</option>
+            <option value="Investment">Investment</option>
+            <option value="Other">Other</option>
+        </select>
+
+        <input type="text" id="otherInput" placeholder="Enter Category" style="display:none;">
+
+        <input type="number" id="amount" placeholder="Amount">
+
+        <button onclick="addTransaction()">Add</button>
+
+    </div>
+
+    <ul id="transactionList"></ul>
+    <div class="chart-box">
+        <canvas id="financeChart"></canvas>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

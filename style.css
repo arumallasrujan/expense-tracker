@@ -1,0 +1,141 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 90%;
+    max-width: 600px;
+    margin: 40px auto;
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 14px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 22px;
+}
+
+.income-section {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.income-section input {
+    flex: 1;
+    padding: 10px;
+    font-size: 14px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+.button-group {
+    display: flex;
+    gap: 6px;
+}
+
+button {
+    padding: 8px 14px;
+    font-size: 13px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+button:not(.reset-btn) {
+    background: #667eea;
+    color: white;
+}
+
+button:not(.reset-btn):hover {
+    background: #5563c1;
+}
+
+.reset-btn {
+    background: #e74c3c;
+    color: white;
+}
+
+.reset-btn:hover {
+    background: #c0392b;
+}
+
+.summary {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.card {
+    flex: 1;
+    background: #f5f7ff;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.card h3 {
+    font-size: 14px;
+    margin: 0;
+}
+
+.card p {
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 6px;
+}
+
+
+.add-section {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.add-section select,
+.add-section input {
+    flex: 1;
+    padding: 10px;
+    font-size: 14px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+
+#transactionList {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 20px;
+}
+
+#transactionList li {
+    padding: 8px;
+    background: #f4f6ff;
+    margin-bottom: 6px;
+    border-radius: 8px;
+    font-size: 13px;
+}
+
+
+
+.chart-box {
+    display: flex;
+    justify-content: center;
+}
+
+.chart-box canvas {
+    max-width: 260px !important;
+    max-height: 260px !important;
+}
